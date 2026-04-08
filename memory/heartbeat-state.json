@@ -1,7 +1,7 @@
 {
   "lastChecks": {
-    "gateway": 1743327420,
-    "memoryMaintenance": 1743325680
+    "gateway": 1775648280,
+    "memoryMaintenance": 1775648280
   },
   "heartbeatCount": {
     "2026-03-26": 7,
@@ -15,6 +15,7 @@
     "danceSchedulerDev": "2026-03-30 - dev server port 3099 not running, needs npm run dev in project dir",
     "staleConfigWarning": "2026-03-25T07:05:00+10:00 - minimax-portal-auth plugin not found; stale entry in plugins config",
     "telegramUploadIssue": "2026-03-28 - sendAnimation/GIF uploads blocked with HTTP 413; PNG renders recommended as fallback",
-    "sonicKnucklesSTL": "2026-03-30T14:19:00+10:00 - 4 zones extracted via Blender bmesh; assembly validated; CAD needed for watertight separation"
+    "sonicKnucklesSTL": "2026-03-30T14:19:00+10:00 - 4 zones extracted via Blender bmesh; assembly validated; CAD needed for watertight separation",
+    "configCompactionRemoved": "2026-04-08 - compaction key removed from openclaw.json by openclaw doctor --fix (unrecognized); reserveTokensFloor setting lost"
   }
 }

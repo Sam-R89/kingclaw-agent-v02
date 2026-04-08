@@ -12,17 +12,8 @@
 - Reasoning: enabled
 - M2.7-highspeed variant: available (same quality, faster — worth testing)
 
-## Local Models (Ollama — Windows Host)
-Ollama server: `http://172.31.0.1:11434/v1`
-
-| Model | Context | Best For |
-|-------|---------|----------|
-| `qwen2.5-coder:7b` | 32K | Coding tasks |
-| `qwen3.5:9b` | 8K | Daily driver / fast tasks |
-| `llama3.1:8b` | 128K | General reasoning / fallback |
-| `qwen3:30b-a3b` | 8K | Complex tasks (slow, capable) |
-| `llama3.2:latest` | 128K | Lightweight tasks |
-| `nomic-embed-text:latest` | — | Vector embeddings for memory search |
+## Local Models
+Ollama was previously available on the Windows host but has been removed. M2.7-only configuration.
 
 ## MCP Servers
 - **MiniMax** (`minimax-coding-plan-mcp`): web_search, understand_image

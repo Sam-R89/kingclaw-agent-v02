@@ -14,5 +14,4 @@
 Key: session-notes, coding-agent, discord, gemini, gh-issues, github, gog, healthcheck, mcporter, node-connect, obsidian, tmux, video-frames, weather, wacli
 
 ## Notes
-- Ollama removed from config (2026-03-29)
 - See `vault/reference/infrastructure.md` for full setup docs
